@@ -1,0 +1,4 @@
+@Secured → chỉ kiểm tra ROLE.
+@PreAuthorize → kiểm tra ROLE + điều kiện nghiệp vụ động.
+
+Vì yêu cầu "chỉ người tạo task được xóa task", nên @PreAuthorize là lựa chọn phù hợp nhất.
